@@ -43,4 +43,4 @@ On the machine where glut is developed, the configs are normal folders and confs
 
 ## Plugins
 
-Third-party shell plugins are pinned in `config/dms/plugins.lock.json` and restored with `dms plugins restore`. The [[Plugin Store|Plugin-Store]] updates the file on every install and removal.
+Third-party shell plugins are pinned in `config/dms/plugins.lock.json` and restored with `dms plugins restore`. The [Plugin Store](Plugin-Store) updates the file on every install and removal.

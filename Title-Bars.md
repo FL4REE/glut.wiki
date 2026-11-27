@@ -14,7 +14,7 @@ Hyprland windows have no title bars by default. glut can add them to every windo
 - macOS-style buttons on the left: **red** closes the window, **green** maximizes it (again to restore).
 - The window title in the middle.
 - **Double-click** the bar to maximize.
-- Colors follow the current [[theme|Themes]]: the bar is a shade lighter than the theme background, the title uses its text color. Switching themes recolors the bars.
+- Colors follow the current [theme](Themes): the bar is a shade lighter than the theme background, the title uses its text color. Switching themes recolors the bars.
 
 Your choice is remembered: after logging in again, title bars are on if they were on before.
 

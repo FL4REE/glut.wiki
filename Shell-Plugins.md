@@ -1,6 +1,6 @@
 # Shell Plugins
 
-DankMaterialShell plugins that come with glut. Switch them on or off in the [[Plugin Store|Plugin-Store]] (tab **Installiert**) or in DMS settings → Plugins.
+DankMaterialShell plugins that come with glut. Switch them on or off in the [Plugin Store](Plugin-Store) (tab **Installiert**) or in DMS settings → Plugins.
 
 ## Made for glut
 
@@ -15,10 +15,10 @@ Right-click any empty spot on the desktop.
 | Apps, Terminal, Dateimanager, Browser | Launch the basics |
 | **Tools** | Color picker, clipboard, notes, process list, btop, night light, do-not-disturb (toggle / 1 hour / until tomorrow), caffeine, power profile, audio output, dock show/hide, app bar ↔ dock, dictation, song recognition, Plugin Store |
 | **Screenshot** | Area, full screen, active window, all screens |
-| **Bereich** | The [[Area Tools|Area-Tools]]: OCR, Google Lens, translate, record |
-| **Wallpaper** | Next, previous, random, pick a file, carousel, [[live wallpapers|Wallpapers]] |
+| **Bereich** | The [Area Tools](Area-Tools): OCR, Google Lens, translate, record |
+| **Wallpaper** | Next, previous, random, pick a file, carousel, [live wallpapers](Wallpapers) |
 | **Theme** | Pick, next, gallery, search online, save current, light/dark |
-| **System** | Updates, keybindings, window overview, window rules, rename workspace, [[title bars|Title-Bars]] on/off, float all windows, match Pokémon to theme, auto-hide the bars |
+| **System** | Updates, keybindings, window overview, window rules, rename workspace, [title bars](Title-Bars) on/off, float all windows, match Pokémon to theme, auto-hide the bars |
 | Einstellungen, Sperren, Power | Settings, lock, power menu |
 
 ### RunCat
@@ -37,11 +37,11 @@ Pop-ups in the style of FluentFlyout for music (cover, title, progress, shuffle/
 
 ### Blow off some steam
 
-A weapon case in the bar: smash a frozen snapshot of your desktop with cartoon weapons, harmlessly. A DMS port of [blow-off-some-steam](https://github.com/erikrjohansson/blow-off-some-steam) by erikrjohansson (MIT), made with the [[Plugin Store|Plugin-Store]] porting flow.
+A weapon case in the bar: smash a frozen snapshot of your desktop with cartoon weapons, harmlessly. A DMS port of [blow-off-some-steam](https://github.com/erikrjohansson/blow-off-some-steam) by erikrjohansson (MIT), made with the [Plugin Store](Plugin-Store) porting flow.
 
 ## From theme-switcher
 
-- **Theme Gallery**: a bar widget with a pop-out of all [[themes|Themes]]; click one to apply.
+- **Theme Gallery**: a bar widget with a pop-out of all [themes](Themes); click one to apply.
 - **Theme Switcher**: theme search in the launcher (`~`).
 
 ## Third-party

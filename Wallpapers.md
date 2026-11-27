@@ -6,7 +6,7 @@
 
 Right-click the desktop → **Wallpaper** for next, previous, random, or picking a file.
 
-Every [[theme|Themes]] brings its own wallpaper; applying a theme sets it.
+Every [theme](Themes) brings its own wallpaper; applying a theme sets it.
 
 ## Live wallpapers
 

@@ -4,7 +4,7 @@
 | :--- | :--- |
 | Terminal | [Ghostty](https://ghostty.org), `SUPER + Return` |
 | Shell | [Fish](https://fishshell.com) |
-| Prompt | [Starship](https://starship.rs), colored by the [[theme|Themes]] |
+| Prompt | [Starship](https://starship.rs), colored by the [theme](Themes) |
 | Editor | [Neovim](https://neovim.io) with [AstroNvim](https://astronvim.com), colored by the theme |
 
 ## A Pokémon that matches the theme

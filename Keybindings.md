@@ -14,17 +14,17 @@
 | `SUPER + ALT + T` | Pick a theme | [[Themes]] |
 | `SUPER + ALT + N` | Next theme | [[Themes]] |
 | `SUPER + ALT + W` | Wallpaper carousel | [[Wallpapers]] |
-| `SUPER + ALT + B` | Left app bar ↔ dock at the bottom | [[Bar and Dock|Bar-and-Dock]] |
-| `SUPER + ALT + F` | Title bars on all windows on/off | [[Title Bars|Title-Bars]] |
+| `SUPER + ALT + B` | Left app bar ↔ dock at the bottom | [Bar and Dock](Bar-and-Dock) |
+| `SUPER + ALT + F` | Title bars on all windows on/off | [Title Bars](Title-Bars) |
 | `SUPER + ALT + D` | Dictation: start / stop | [[Dictation]] |
 | `SUPER + ALT + SHIFT + D` | Dictation: discard | [[Dictation]] |
-| `SUPER + ALT + O` | Area: copy text (OCR) | [[Area Tools|Area-Tools]] |
-| `SUPER + ALT + G` | Area: search with Google Lens | [[Area Tools|Area-Tools]] |
-| `SUPER + ALT + U` | Area: translate | [[Area Tools|Area-Tools]] |
-| `SUPER + ALT + R` | Area: record video (again to stop) | [[Area Tools|Area-Tools]] |
-| `SUPER + ALT + SHIFT + R` | Area: record video with sound | [[Area Tools|Area-Tools]] |
-| `SUPER + ALT + S` | Which song is playing? | [[Song Recognition|Song-Recognition]] |
-| `SUPER + ALT + P` | Plugin Store | [[Plugin Store|Plugin-Store]] |
+| `SUPER + ALT + O` | Area: copy text (OCR) | [Area Tools](Area-Tools) |
+| `SUPER + ALT + G` | Area: search with Google Lens | [Area Tools](Area-Tools) |
+| `SUPER + ALT + U` | Area: translate | [Area Tools](Area-Tools) |
+| `SUPER + ALT + R` | Area: record video (again to stop) | [Area Tools](Area-Tools) |
+| `SUPER + ALT + SHIFT + R` | Area: record video with sound | [Area Tools](Area-Tools) |
+| `SUPER + ALT + S` | Which song is playing? | [Song Recognition](Song-Recognition) |
+| `SUPER + ALT + P` | Plugin Store | [Plugin Store](Plugin-Store) |
 
 `SUPER + SHIFT + V` is also bound (download a video link from the clipboard with voe-dl), but voe-dl is a personal tool and not installed by glut.
 

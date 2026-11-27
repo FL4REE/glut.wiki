@@ -33,7 +33,7 @@ Omarchy plugins are QML like DMS plugins, but they use Omarchy's own building bl
 2. Writes a `PORTING.md` next to it: the goal, DMS plugins to learn from, the steps, and a license check.
 3. Opens a terminal with [Claude Code](https://claude.com/claude-code) in that folder, which rebuilds the plugin as a DMS plugin and asks before switching anything on.
 
-Ports with a license that allows redistribution can go into glut (`projects/`); without one they stay local. Example: *Blow off some steam*, see [[Shell Plugins|Shell-Plugins]].
+Ports with a license that allows redistribution can go into glut (`projects/`); without one they stay local. Example: *Blow off some steam*, see [Shell Plugins](Shell-Plugins).
 
 Omarchy previews are WebP images and need `qt6-imageformats` (installed by glut).
 
