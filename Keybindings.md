@@ -15,6 +15,7 @@
 | `SUPER + ALT + N` | Next theme | [[Themes]] |
 | `SUPER + ALT + W` | Wallpaper carousel | [[Wallpapers]] |
 | `SUPER + ALT + B` | Left app bar ↔ dock at the bottom | [[Bar and Dock|Bar-and-Dock]] |
+| `SUPER + ALT + F` | Title bars on all windows on/off | [[Title Bars|Title-Bars]] |
 | `SUPER + ALT + D` | Dictation: start / stop | [[Dictation]] |
 | `SUPER + ALT + SHIFT + D` | Dictation: discard | [[Dictation]] |
 | `SUPER + ALT + O` | Area: copy text (OCR) | [[Area Tools|Area-Tools]] |

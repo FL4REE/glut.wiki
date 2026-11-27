@@ -18,7 +18,7 @@ Right-click any empty spot on the desktop.
 | **Bereich** | The [[Area Tools|Area-Tools]]: OCR, Google Lens, translate, record |
 | **Wallpaper** | Next, previous, random, pick a file, carousel, [[live wallpapers|Wallpapers]] |
 | **Theme** | Pick, next, gallery, search online, save current, light/dark |
-| **System** | Updates, keybindings, window overview, window rules, rename workspace, float all windows, match Pokémon to theme, auto-hide the bars |
+| **System** | Updates, keybindings, window overview, window rules, rename workspace, [[title bars|Title-Bars]] on/off, float all windows, match Pokémon to theme, auto-hide the bars |
 | Einstellungen, Sperren, Power | Settings, lock, power menu |
 
 ### RunCat
