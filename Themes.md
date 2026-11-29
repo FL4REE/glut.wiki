@@ -1,6 +1,8 @@
 # Themes
 
-A glut theme is a palette plus a wallpaper. Applying one recolors the whole desktop at once: the shell (bar, launcher, panels), window borders, Starship prompt, Neovim, the icon theme, and the [[Terminal]] Pokémon. The engine is [`themectl`](https://github.com/FL4REE/theme-switcher); colors reach the shell through DankMaterialShell and matugen.
+A glut theme is a palette plus a wallpaper. Applying one recolors the whole desktop at once: the shell (launcher, panels, menus), window borders, Starship prompt, Neovim, the icon theme, and the [[Terminal]] Pokémon. The engine is [`themectl`](https://github.com/FL4REE/theme-switcher); colors reach the shell through DankMaterialShell and matugen.
+
+**Except the bars.** The top bar, the left app bar and the dock keep a fixed neutral grey (`#202125`, the grey of the Windows 11 taskbar) with slightly lighter widget islands (`#2d2e32`), no matter which theme is active. Only the active workspace marker uses the theme's accent. Set in `~/.config/dms/settings.json`: `surfaceColor = "custom"` and `surfaceCustomColor` per bar and dock, `widgetBackgroundColor = "custom"` and `widgetBackgroundCustomColor` for the islands. Set `surfaceColor` back to `"default"` to let the theme color them again.
 
 glut ships 136 themes. Their palettes are in the repo (`themes/`), their wallpapers come from the [release pack](https://github.com/FL4REE/glut/releases/tag/wallpapers-v1).
 
