@@ -38,4 +38,4 @@ Check that the target is switched on in `~/.config/theme-switcher/config.toml` (
 
 ### confsync refuses to commit
 
-It found something that looks like a secret in the changes. Run `confsync` in a terminal to see which line, remove the secret from the config (move it to a private file outside the mirrored folders), then `confsync update` again.
+It found something that looks like a secret. The notification names the file and the field, never the value. Either remove the secret from that file or add the file to `config/exclude.txt`, then run `confsync update --push`. Until then nothing is synced. DankMaterialShell's `plugin_settings.json` is excluded for this reason: it stores plugin API keys in plain text.
